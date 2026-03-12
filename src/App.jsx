@@ -45,9 +45,11 @@ const chaosMissions = [
           Your Mission
         </h2> 
         <p className=" p-4 text-white text-center"> {mission} </p> {/* displaying the chaos decision here*/}
-  <button
+ <a href="https://embrace-chaosmadlabhackathon.vercel.app/"
+ target="_blank"
+ className="cursor-pointer font-bold mx-auto"> <button
   onClick={generateMission}
-  className=" cursor-pointer font-bold mx-auto bg-green-600 p-4 rounded-2xl mb-10"> CLICK THIS LINK TO DO MATH CALCULATION </button>
+  className="  bg-green-600 p-4 rounded-2xl mb-10"> CLICK THIS LINK TO DO CHAOTIC MATH CALCULATION </button></a>
     </div>
 
     </div>
